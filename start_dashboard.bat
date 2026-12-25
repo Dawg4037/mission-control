@@ -3,9 +3,12 @@ rem ---- Mission Control launcher (normal browser window) ----
 cd /d "%~dp0"
 set PY=python
 where py >nul 2>nul && set PY=py
-%PY% --version >nul 2>nul || (
-  echo Python was not found. Install it from https://python.org
-  echo ^(check "Add python.exe to PATH" during install^), then run this again.
+echo Checking Python. The first time, this can take a few minutes.
+%PY% -c "print('Python is ready.')" || (
+  echo.
+  echo Python is not installed yet. It is free here:
+  echo   https://www.python.org/downloads/windows/
+  echo Install it, then double-click this file again.
   pause
   exit /b 1
 )

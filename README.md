@@ -7,8 +7,8 @@ From the YouTube channel [Not Too Techy](https://www.youtube.com/@Dawg4037).
 ## Get it running
 
 1. Click the green **Code** button on this page, then **Download ZIP**. Right-click the ZIP and choose **Extract All**.
-2. Install Python from [python.org](https://www.python.org/downloads/). On the installer's first screen, check **Add python.exe to PATH**.
-3. Open the folder and double-click **start_dashboard**. The dashboard opens in your browser.
+2. Get Python, which is free. On Python's [Windows downloads page](https://www.python.org/downloads/windows/), open the latest **Python install manager**, download the **Installer (MSIX)**, open it and click **Install**. If it asks about adding something to your PATH, say yes. If you already have Python, skip this step.
+3. Open the Mission Control folder and double-click **start_dashboard**. The first time can take a few minutes while Python finishes setting up. Then the dashboard opens in your browser.
 
 Leave the small "Mission Control Server" window running. Closing it shuts the dashboard down.
 
